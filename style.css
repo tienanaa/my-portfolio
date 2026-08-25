@@ -1,0 +1,60 @@
+body {
+  background: rgb(3, 11, 17);
+  margin: 0;
+  color: rgb(238, 238, 238);
+}
+.row-center {
+  display: flex;
+  justify-content: center;
+}
+.col-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.self-sect {
+  width: 80%;
+  margin: 40px auto;
+  padding: 16px 40px;
+  border-radius: 16px;
+  gap: 40px;
+  background: rgb(9, 28, 49, 0.4);
+}
+
+.avatar {
+  width: 350px;
+  border-radius: 10px;
+}
+
+.info {
+  align-items: center;
+  padding-bottom: 120px;
+}
+.name {
+  color: rgb(246, 201, 14);
+  text-shadow: 0 0 1px rgb(238, 238, 238);
+}
+.desc {
+}
+
+.manifest-sec {
+  width: 80%;
+  margin: 40px auto;
+  padding: 16px 0px;
+  border-radius: 16px;
+  background: rgb(9, 28, 49, 0.4);
+  align-items: center;
+}
+.manifest-tit {
+  color: rgb(246, 201, 14);
+  text-shadow: 0 0 1px rgb(238, 238, 238);
+}
+.btn {
+  padding: 8px 16px;
+  border: 1px solid rgb(216, 214, 214);
+  border-radius: 12px;
+}
+.btn:hover {
+  box-shadow: 0 0 10px rgb(204, 203, 203);
+}
